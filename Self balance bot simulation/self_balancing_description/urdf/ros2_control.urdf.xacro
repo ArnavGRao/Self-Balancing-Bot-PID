@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ===== ros2_control interface definition ===== -->
+  <ros2_control name="GazeboSimSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+
+    <!-- Left wheel joint -->
+    <joint name="l_Left_Motor001__to__l_Left_Wheel001">
+      <command_interface name="velocity">
+        <param name="min">-50.0</param>
+        <param name="max">50.0</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <!-- Right wheel joint -->
+    <joint name="l_Right_Motor001__to__l_Right_Wheel001">
+      <command_interface name="velocity">
+        <param name="min">-50.0</param>
+        <param name="max">50.0</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+
+  <!-- ===== gz_ros2_control Gazebo plugin ===== -->
+  <!-- This plugin bridges ros2_control to the Gazebo simulation -->
+  <gazebo>
+    <plugin filename="gz_ros2_control-system"
+            name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(find self_balancing_control)/config/controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

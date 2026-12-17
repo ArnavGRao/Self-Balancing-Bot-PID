@@ -1,0 +1,38 @@
+pid_controller:
+  ros__parameters:
+    use_sim_time: true
+
+    # Inner Balance Loop (Tilt PID calibrated for L_eff = 0.3138 m, wn^2 = 31.26 rad/s^2)
+    # ki_pitch > g (9.81) provides positive gravitational restoring acceleration
+    # kp_pitch provides velocity damping (zeta ~ 0.7)
+    # kd_pitch provides inertia compensation
+    kp_pitch: 5.5
+    ki_pitch: 20.0
+    kd_pitch: 0.20
+
+    # Outer Speed/Position Loop (smoothly regulates linear drift without overpowering balance)
+    kp_speed: 0.05
+    ki_speed: 0.005
+
+    # Active Yaw Stabilization (damping yaw rate to keep robot rolling straight)
+    kd_yaw: 0.2
+
+    # Tilt Geometry & Offsets
+    target_pitch_offset: 0.0     # Radians (virtual zero at equilibrium)
+    tilt_axis: "roll"            # "roll" because wheel axle is along X-axis
+    invert_tilt: false           # Set true if sign of tilt angle is reversed
+    invert_motor: false          # Standard motor command direction
+
+    # Robot Physical Parameters
+    wheel_radius: 0.0325         # meters
+    wheel_separation: 0.2110     # meters (actual distance between wheel centers)
+
+    # Wheel Joint Names (matching URDF and controller_manager)
+    left_wheel_joint: "l_Left_Motor001__to__l_Left_Wheel001"
+    right_wheel_joint: "l_Right_Motor001__to__l_Right_Wheel001"
+
+    # Safety and Limits
+    max_tilt_angle: 1.2          # ~70 deg cutoff
+    max_integral: 1.0            # Anti-windup saturation limit
+    max_cmd_vel: 1.6             # Max motor speed command (m/s, 50 rad/s * 0.0325m)
+    control_rate: 100.0          # Control loop rate (Hz)

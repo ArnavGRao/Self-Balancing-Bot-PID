@@ -1,0 +1,54 @@
+<?xml version="1.0" ?>
+<robotMeta>
+ <robotName>self_balancing_bot</robotName>
+ <urdfFileName>self_balancing_bot.urdf</urdfFileName>
+ <packageName>UrdfFiles</packageName>
+ <meshesDir>meshes </meshesDir>
+ <robotType>nonspecific</robotType>
+ <generateCodeForRosVersion>jazzy</generateCodeForRosVersion>
+ <rootLinkName>l_Chassis001</rootLinkName>
+ <xacroWrapperFileName>self_balancing_bot_wrapper.urdf.xacro</xacroWrapperFileName>
+ <controllersConfigFileName>self_balancing_bot_controllers.yaml</controllersConfigFileName>
+ <joints>
+  <joint>
+   <name>l_Chassis001__to__l_Left_Motor001</name>
+   <jointSpecific>unset</jointSpecific>
+   <jointRotationDirection>unset</jointRotationDirection>
+   <jointRelTotalCenterOfMass_x>0.08500026988267213</jointRelTotalCenterOfMass_x>
+   <jointRelTotalCenterOfMass_y>0.008787005426866955</jointRelTotalCenterOfMass_y>
+   <jointRelTotalCenterOfMass_z>-0.03267242246186839</jointRelTotalCenterOfMass_z>
+  </joint>
+  <joint>
+   <name>l_Chassis001__to__l_Right_Motor001</name>
+   <jointSpecific>unset</jointSpecific>
+   <jointRotationDirection>unset</jointRotationDirection>
+   <jointRelTotalCenterOfMass_x>-0.08499973011732787</jointRelTotalCenterOfMass_x>
+   <jointRelTotalCenterOfMass_y>0.008787005426866955</jointRelTotalCenterOfMass_y>
+   <jointRelTotalCenterOfMass_z>-0.032672422461868376</jointRelTotalCenterOfMass_z>
+  </joint>
+  <joint>
+   <name>l_Right_Motor001__to__l_Right_Wheel001</name>
+   <jointSpecific>unset</jointSpecific>
+   <jointRotationDirection>unset</jointRotationDirection>
+   <jointRelTotalCenterOfMass_x>-0.09440973011732787</jointRelTotalCenterOfMass_x>
+   <jointRelTotalCenterOfMass_y>3.7008798615005386e-05</jointRelTotalCenterOfMass_y>
+   <jointRelTotalCenterOfMass_z>-0.052672423937007905</jointRelTotalCenterOfMass_z>
+  </joint>
+  <joint>
+   <name>l_Left_Motor001__to__l_Left_Wheel001</name>
+   <jointSpecific>unset</jointSpecific>
+   <jointRotationDirection>unset</jointRotationDirection>
+   <jointRelTotalCenterOfMass_x>0.09441026988267213</jointRelTotalCenterOfMass_x>
+   <jointRelTotalCenterOfMass_y>3.700879861504802e-05</jointRelTotalCenterOfMass_y>
+   <jointRelTotalCenterOfMass_z>-0.05267242393700781</jointRelTotalCenterOfMass_z>
+  </joint>
+  <joint>
+   <name>imu_joint</name>
+   <jointSpecific>unset</jointSpecific>
+   <jointRotationDirection>unset</jointRotationDirection>
+   <jointRelTotalCenterOfMass_x>0.0</jointRelTotalCenterOfMass_x>
+   <jointRelTotalCenterOfMass_y>0.0</jointRelTotalCenterOfMass_y>
+   <jointRelTotalCenterOfMass_z>0.0</jointRelTotalCenterOfMass_z>
+  </joint>
+ </joints>
+</robotMeta>

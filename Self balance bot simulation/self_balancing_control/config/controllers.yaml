@@ -1,0 +1,45 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+joint_state_broadcaster:
+  ros__parameters:
+    use_sim_time: true
+
+diff_drive_controller:
+  ros__parameters:
+    use_sim_time: true
+
+    # Wheel joint names
+    left_wheel_names: ["l_Left_Motor001__to__l_Left_Wheel001"]
+    right_wheel_names: ["l_Right_Motor001__to__l_Right_Wheel001"]
+
+    # Wheel geometry
+    wheel_separation: 0.2110     # distance between wheel centers (m, measured from CAD wheel cylinders)
+    wheel_radius: 0.0325         # wheel radius (m)
+
+    # Multipliers (use 1.0 unless calibration says otherwise)
+    wheel_separation_multiplier: 1.0
+    left_wheel_radius_multiplier: 1.0
+    right_wheel_radius_multiplier: -1.0
+
+    # TF publishing
+    publish_rate: 50.0           # Hz
+    odom_frame_id: odom
+    base_frame_id: l_Chassis001
+    pose_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+    twist_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+
+    # Odometry
+    open_loop: false
+    position_feedback: true      # use position (not velocity) for odometry
+    enable_odom_tf: true
+
+    # Velocity commands
+    cmd_vel_timeout: 0.0         # 0.0 disables timeout braking

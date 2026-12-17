@@ -1,0 +1,23 @@
+{
+  "session_id": 1,
+  "timestamp": "2026-12-16 16:46:32",
+  "stage": "PASSIVE_SYSID",
+  "observation": "Free Fall from balance point",
+  "events": [],
+  "samples": 230,
+  "params": {
+    "TP": -3.55,
+    "DBL": 80,
+    "DBR": 70,
+    "DBLR": 105,
+    "DBRR": 70,
+    "PMAX": 145,
+    "KP": 2.5,
+    "KD": 0.35,
+    "KI": 20.0,
+    "KV": 0.0,
+    "KIS": 0.0,
+    "KPY": 0.0,
+    "KIY": 0.0
+  }
+}

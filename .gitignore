@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ROS 2 / Colcon / CMake
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Editors & OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

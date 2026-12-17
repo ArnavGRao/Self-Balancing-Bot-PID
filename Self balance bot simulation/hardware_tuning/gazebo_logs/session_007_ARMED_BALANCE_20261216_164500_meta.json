@@ -1,0 +1,23 @@
+{
+  "session_id": 7,
+  "timestamp": "2026-12-16 16:45:00",
+  "stage": "ARMED_BALANCE",
+  "observation": "Armed Balancing",
+  "events": [],
+  "samples": 27,
+  "params": {
+    "TP": 0.0,
+    "DBL": 80,
+    "DBR": 80,
+    "DBLR": 80,
+    "DBRR": 80,
+    "PMAX": 140,
+    "KP": 12.0,
+    "KD": 0.5,
+    "KI": 0.0,
+    "KV": 0.0,
+    "KIS": 0.0,
+    "KPY": 0.0,
+    "KIY": 0.0
+  }
+}

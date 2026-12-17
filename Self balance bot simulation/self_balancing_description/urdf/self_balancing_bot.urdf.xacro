@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="self_balancing_bot">
+    <xacro:arg name="use_ros2_control" default="true"/>
+
+    <!-- Core URDF (links, joints, meshes) -->
+    <xacro:include filename="$(find self_balancing_description)/urdf/self_balancing_bot.urdf"/>
+
+    <!-- Gazebo sensor plugins (IMU) -->
+    <xacro:include filename="sensors.urdf.xacro"/>
+
+    <!-- ros2_control hardware interface for Gazebo -->
+    <xacro:if value="$(arg use_ros2_control)">
+        <xacro:include filename="ros2_control.urdf.xacro"/>
+    </xacro:if>
+</robot>
