@@ -16,6 +16,12 @@ CMakeCache.txt
 Makefile
 cmake_install.cmake
 
+# Arduino / C++ build artifacts
+*.o
+*.elf
+*.bin
+*.hex
+
 # Editors & OS
 .DS_Store
 Thumbs.db
